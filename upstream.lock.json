@@ -55,6 +55,6 @@
     "version_code": 6
   },
   "schema_version": 1,
-  "upstream_commit": "010fc314981cccd325254a421eda56e329843333",
+  "upstream_commit": "78ecef1184f5a31aa6ea17235da9aff725ec1a91",
   "upstream_repository": "Ctrl-Creeper/hermes-phone-agent"
 }
